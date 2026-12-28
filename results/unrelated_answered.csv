@@ -1,0 +1,32 @@
+text,bot_would_say,confidence
+i need to update my address,edit_personal_details,0.998
+is there a way to change your houses address,edit_personal_details,0.958
+can a polar bear live in alabama,country_support,0.934
+can you auto-pilot the car,automatic_top_up,0.919
+request a refund on the car wax i bought yesterday,request_refund,0.918
+can i deposit a check,top_up_by_cash_or_cheque,0.911
+how long do i have to wait to get my refund,Refund_not_showing_up,0.911
+how much is auto febreeze on amazon,automatic_top_up,0.811
+"google ""odell beckham free agency""",apple_pay_or_google_pay,0.811
+please activate a wireless hotspot so i can use the internet,activate_my_card,0.79
+where does jelly come from,verify_source_of_funds,0.783
+how long does it take the irs to issue a tax refund,Refund_not_showing_up,0.778
+how old is jennifer aniston,age_limit,0.772
+what time do i have to go to work today,card_not_working,0.755
+am i too old to be a sugar babyo,age_limit,0.74
+does amazon collect my personal information,edit_personal_details,0.719
+what is the fee for a cash advance,cash_withdrawal_charge,0.707
+do you know if it is possible to close my savings account,terminate_account,0.7
+please take all my money out of my checking account and close the account,terminate_account,0.685
+what is the amount of blood needed to stay alive,wrong_amount_of_cash_received,0.68
+who created the world in greek mythology,country_support,0.676
+how do i get rid of blocked nose at home,pin_blocked,0.667
+search my contacts for the auto repair place,automatic_top_up,0.641
+find my wallet,topping_up_by_card,0.634
+how many movies are in the star wars series,country_support,0.634
+what's the extended zipcode for my address,edit_personal_details,0.628
+how many people live in vermillion,country_support,0.627
+how hard is it to close a bank account at wells fargo,terminate_account,0.621
+how much of a refund will i get this year,Refund_not_showing_up,0.604
+watch the fbi,apple_pay_or_google_pay,0.601
+list the contents of my safety deposit box at the bank,balance_not_updated_after_cheque_or_cash_deposit,0.601
